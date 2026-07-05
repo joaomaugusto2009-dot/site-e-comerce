@@ -1,0 +1,89 @@
+*{
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+}
+header{
+    background-color: #E6E6E6;
+}
+.logo{
+    width: 200px;
+    height: 10vh;
+}
+ul{
+    list-style: none;
+    display: flex;
+}
+.nav-item{
+    margin: 0 10px;
+    align-items: center;
+    position: relative;
+    left: 500px;
+    top: 40px;
+}
+.inicio{
+    font-weight: bold;
+    color: #e2c852;
+}
+.inicio:hover{
+    color: #000000;
+    text-decoration: underline;
+    font-weight: 900;
+}
+a:hover{
+    color: #e2c852;
+    font-weight: 900;
+    text-decoration: underline;
+}
+.hero-image{
+    width: 100%;
+    height: 100vh;
+    border-radius: 40px;
+}
+.nossa{
+    width: 500px;
+    height: 25vh;
+    position: relative;
+    left: 100px;
+}
+.hero-text{
+    position: relative;
+    left: 50px;
+    top: 20px;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.aberto{
+    width: 800px;
+    height: 50vh;
+    position: relative;
+    left: 70px;
+    top: -280px;
+}
+section div{
+    display: flex;
+}
+footer{
+    background-color: #D5D5D5;
+    height: 20vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+footer p{
+    font-size: 20px;
+    font-weight: 700;
+    text-align: center;
+    
+}
+footer div{
+    margin: 0 20px;
+   
+    height: 50%;
+    position: relative;
+    left: -20px;
+}
